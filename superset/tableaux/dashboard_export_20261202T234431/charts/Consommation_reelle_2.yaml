@@ -1,0 +1,22 @@
+slice_name: "Consommation r\xE9elle"
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 1__table
+  viz_type: big_number_total
+  metric: conso_l100
+  y_axis_format: .2f
+  subheader: l/100 km
+  adhoc_filters:
+  - clause: WHERE
+    subject: jour
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+query_context: null
+cache_timeout: null
+uuid: 412b3e68-449e-442b-b2f0-e15b6418b42e
+version: 1.0.0
+dataset_uuid: 8c77ce20-9b09-4649-ae1c-4a5f3944df9d

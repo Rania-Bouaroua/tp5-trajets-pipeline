@@ -1,0 +1,28 @@
+slice_name: "Dur\xE9e des runs (s)"
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 3__table
+  viz_type: echarts_timeseries_bar
+  x_axis: jour_traite
+  metrics:
+  - expressionType: SIMPLE
+    column:
+      column_name: duree_s
+    aggregate: MAX
+    label: MAX(duree_s)
+  groupby:
+  - state
+  row_limit: 1000
+  show_value: true
+  y_axis_format: ',.0f'
+  show_legend: true
+  adhoc_filters: []
+  x_axis_sort_asc: true
+query_context: null
+cache_timeout: null
+uuid: 7a35c070-7368-48a9-be00-86da28f36801
+version: 1.0.0
+dataset_uuid: faa66bf4-fa88-478a-8935-be4992b38466

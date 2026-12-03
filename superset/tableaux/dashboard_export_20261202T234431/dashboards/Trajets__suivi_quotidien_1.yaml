@@ -1,0 +1,315 @@
+dashboard_title: 'Trajets : suivi quotidien'
+description: null
+css: null
+slug: trajets-suivi
+certified_by: null
+certification_details: null
+published: true
+uuid: 35dc827c-0dbc-4600-b98d-a60aad8a2202
+position:
+  DASHBOARD_VERSION_KEY: v2
+  ROOT_ID:
+    type: ROOT
+    id: ROOT_ID
+    children:
+    - GRID_ID
+  GRID_ID:
+    type: GRID
+    id: GRID_ID
+    children:
+    - ROW-md
+    - ROW-nb
+    - ROW-km
+    - ROW-bas
+    - ROW-N-SITDV5PN
+    parents:
+    - ROOT_ID
+  HEADER_ID:
+    type: HEADER
+    id: HEADER_ID
+    meta:
+      text: 'Trajets : suivi quotidien'
+  ROW-md:
+    type: ROW
+    id: ROW-md
+    children:
+    - MARKDOWN-fraicheur
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    meta:
+      background: BACKGROUND_TRANSPARENT
+  MARKDOWN-fraicheur:
+    type: MARKDOWN
+    id: MARKDOWN-fraicheur
+    children: []
+    meta:
+      width: 12
+      height: 8
+      code: "**Donn\xE9es au 7 d\xE9cembre 2025**, recalcul\xE9es chaque nuit par\
+        \ Airflow (trajets_quotidien).\nPropri\xE9taire : direction des op\xE9rations.\
+        \ D\xE9finitions : documentation dbt, mod\xE8le trajets_jour."
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-md
+  ROW-nb:
+    type: ROW
+    id: ROW-nb
+    children:
+    - CHART-trend
+    - CHART-conso
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    meta:
+      background: BACKGROUND_TRANSPARENT
+  CHART-trend:
+    type: CHART
+    id: CHART-trend
+    children: []
+    meta:
+      chartId: 1
+      width: 8
+      height: 50
+      sliceName: Trajets par jour
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-nb
+  CHART-conso:
+    type: CHART
+    id: CHART-conso
+    children: []
+    meta:
+      chartId: 2
+      width: 4
+      height: 50
+      sliceName: "Consommation r\xE9elle"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-nb
+  ROW-km:
+    type: ROW
+    id: ROW-km
+    children:
+    - CHART-km
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    meta:
+      background: BACKGROUND_TRANSPARENT
+  CHART-km:
+    type: CHART
+    id: CHART-km
+    children: []
+    meta:
+      chartId: 3
+      width: 12
+      height: 55
+      sliceName: "Kilom\xE8tres par type de route"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-km
+  ROW-bas:
+    type: ROW
+    id: ROW-bas
+    children:
+    - CHART-region
+    - CHART-table
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    meta:
+      background: BACKGROUND_TRANSPARENT
+  CHART-region:
+    type: CHART
+    id: CHART-region
+    children: []
+    meta:
+      chartId: 4
+      width: 6
+      height: 70
+      sliceName: "Trajets par r\xE9gion"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-bas
+  CHART-table:
+    type: CHART
+    id: CHART-table
+    children: []
+    meta:
+      chartId: 5
+      width: 6
+      height: 70
+      sliceName: "\xC9cart \xE0 la conso annonc\xE9e"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-bas
+  ROW-N-SITDV5PN:
+    children:
+    - CHART-QVNUH19G
+    - CHART-9H4SXQUN
+    - CHART-3G29M9TH
+    - CHART-Q70QK3VV
+    - CHART-H84H9RAY
+    id: ROW-N-SITDV5PN
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    type: ROW
+    parents:
+    - ROOT_ID
+    - GRID_ID
+  CHART-QVNUH19G:
+    children: []
+    id: CHART-QVNUH19G
+    meta:
+      chartId: 3
+      height: 50
+      sliceName: "Kilom\xE8tres par type de route"
+      uuid: 3d6e2586-6fd2-44dd-a0ea-0a31f859fb38
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-SITDV5PN
+  CHART-9H4SXQUN:
+    children: []
+    id: CHART-9H4SXQUN
+    meta:
+      chartId: 5
+      height: 50
+      sliceName: "\xC9cart \xE0 la conso annonc\xE9e"
+      uuid: d53575b2-e2c3-4aaf-8490-4ad4d883f898
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-SITDV5PN
+  CHART-3G29M9TH:
+    children: []
+    id: CHART-3G29M9TH
+    meta:
+      chartId: 4
+      height: 50
+      sliceName: "Trajets par r\xE9gion"
+      uuid: 1a659bf6-b6d1-4918-897c-9e6c021eae18
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-SITDV5PN
+  CHART-Q70QK3VV:
+    children: []
+    id: CHART-Q70QK3VV
+    meta:
+      chartId: 1
+      height: 50
+      sliceName: Trajets par jour
+      uuid: 1b5411b1-1938-4aac-9afe-66521b74d053
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-SITDV5PN
+  CHART-H84H9RAY:
+    children: []
+    id: CHART-H84H9RAY
+    meta:
+      chartId: 2
+      height: 50
+      sliceName: "Consommation r\xE9elle"
+      uuid: 412b3e68-449e-442b-b2f0-e15b6418b42e
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-SITDV5PN
+metadata:
+  native_filter_configuration:
+  - id: NATIVE_FILTER-region
+    name: "R\xE9gion"
+    filterType: filter_select
+    type: NATIVE_FILTER
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    controlValues:
+      enableEmptyFilter: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+      defaultToFirstItem: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    targets:
+    - column:
+        name: region
+      datasetUuid: 8c77ce20-9b09-4649-ae1c-4a5f3944df9d
+    description: ''
+  - id: NATIVE_FILTER-route
+    name: Type de route
+    filterType: filter_select
+    type: NATIVE_FILTER
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    controlValues:
+      enableEmptyFilter: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+      defaultToFirstItem: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    targets:
+    - column:
+        name: type_route
+      datasetUuid: 8c77ce20-9b09-4649-ae1c-4a5f3944df9d
+    description: ''
+  - id: NATIVE_FILTER-periode
+    name: "P\xE9riode"
+    filterType: filter_time
+    type: NATIVE_FILTER
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    controlValues: {}
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    targets:
+    - {}
+    description: ''
+  color_scheme: supersetColors
+  refresh_frequency: 0
+  cross_filters_enabled: true
+  timed_refresh_immune_slices: []
+  expanded_slices: {}
+  label_colors: {}
+  shared_label_colors: []
+  map_label_colors: {}
+  color_scheme_domain: []
+theme_uuid: null
+version: 1.0.0

@@ -1,0 +1,26 @@
+slice_name: "Runs en \xE9chec"
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 3__table
+  viz_type: table
+  query_mode: raw
+  all_columns:
+  - jour_traite
+  - run_type
+  - state
+  - taches_ko
+  adhoc_filters:
+  - clause: WHERE
+    subject: state
+    operator: ==
+    comparator: failed
+    expressionType: SIMPLE
+  row_limit: 100
+query_context: null
+cache_timeout: null
+uuid: 6e4688ef-07c7-4df4-82c6-eb745268a558
+version: 1.0.0
+dataset_uuid: faa66bf4-fa88-478a-8935-be4992b38466

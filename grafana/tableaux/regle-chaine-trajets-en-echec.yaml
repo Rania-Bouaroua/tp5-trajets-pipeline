@@ -1,0 +1,51 @@
+apiVersion: 1
+groups:
+    - orgId: 1
+      name: chaine
+      folder: ""
+      interval: 1m
+      rules:
+        - uid: chaine-echec
+          title: ChaÃ®ne trajets en Ã©chec
+          condition: C
+          data:
+            - refId: A
+              queryType: instant
+              relativeTimeRange:
+                from: 600
+                to: 0
+              datasourceUid: loki
+              model:
+                editorMode: code
+                expr: sum(count_over_time({source="alertes"} [10m]))
+                intervalMs: 1000
+                maxDataPoints: 43200
+                queryType: instant
+                refId: A
+            - refId: B
+              datasourceUid: __expr__
+              model:
+                expression: A
+                intervalMs: 1000
+                maxDataPoints: 43200
+                reducer: last
+                refId: B
+                type: reduce
+            - refId: C
+              datasourceUid: __expr__
+              model:
+                conditions:
+                    - evaluator:
+                        params:
+                            - 0
+                        type: gt
+                expression: B
+                intervalMs: 1000
+                maxDataPoints: 43200
+                refId: C
+                type: threshold
+          noDataState: OK
+          execErrState: Error
+          annotations:
+            summary: 'Un run de trajets_quotidien a Ã©chouÃ© : voir le tableau de bord d''exploitation.'
+          isPaused: false

@@ -1,0 +1,18 @@
+database_name: "Airflow (m\xE9tadonn\xE9es)"
+sqlalchemy_uri: postgresql://airflow:XXXXXXXXXX@postgres:5432/airflow
+cache_timeout: null
+expose_in_sqllab: true
+allow_run_async: false
+allow_ctas: false
+allow_cvas: false
+allow_dml: false
+allow_file_upload: false
+extra:
+  metadata_params: {}
+  engine_params: {}
+  metadata_cache_timeout: {}
+  schemas_allowed_for_file_upload: []
+impersonate_user: false
+configuration_method: sqlalchemy_form
+uuid: 1a4e740a-b6db-44ed-b478-ff9c823b5716
+version: 1.0.0

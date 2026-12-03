@@ -1,0 +1,26 @@
+slice_name: "\xC9cart \xE0 la conso annonc\xE9e"
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 2__table
+  viz_type: table
+  query_mode: raw
+  all_columns:
+  - modele
+  - origine
+  - nb_trajets
+  - conso_annoncee_l100
+  - conso_reelle_l100
+  - ecart_pct
+  order_by_cols:
+  - '["ecart_pct", false]'
+  row_limit: 15
+  server_page_length: 15
+  adhoc_filters: []
+query_context: null
+cache_timeout: null
+uuid: d53575b2-e2c3-4aaf-8490-4ad4d883f898
+version: 1.0.0
+dataset_uuid: cc591fe8-c432-4a8c-9ccf-a3788e12a767

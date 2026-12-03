@@ -1,0 +1,8 @@
+# Artefacts et journaux générés
+dbt/trajets_gold/target/
+dbt/trajets_gold/logs/
+superset/tableaux.zip
+__pycache__/
+*.pyc
+# Données (le lakehouse vit dans les volumes Docker)
+*.parquet

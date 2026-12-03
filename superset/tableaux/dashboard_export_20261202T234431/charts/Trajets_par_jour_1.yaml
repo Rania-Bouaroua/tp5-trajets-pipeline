@@ -1,0 +1,29 @@
+slice_name: Trajets par jour
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number
+params:
+  datasource: 1__table
+  viz_type: big_number
+  metric: trajets
+  x_axis: jour
+  time_grain_sqla: P1D
+  show_trend_line: true
+  start_y_axis_at_zero: true
+  header_font_size: 0.4
+  subheader_font_size: 0.15
+  y_axis_format: ',d'
+  adhoc_filters:
+  - clause: WHERE
+    subject: jour
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+query_context: '{"datasource":{"id":1,"type":"table"},"force":false,"queries":[{"filters":[{"col":"jour","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"time_grain_sqla":"P1D","having":"","where":""},"applied_time_extras":{},"columns":[{"timeGrain":"P1D","columnType":"BASE_AXIS","sqlExpression":"jour","label":"jour","expressionType":"SQL","isColumnReference":true}],"metrics":["trajets"],"annotation_layers":[],"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[{"operation":"pivot","options":{"index":["jour"],"columns":[],"aggregates":{"trajets":{"operator":"mean"}},"drop_missing_columns":true}},{"operation":"flatten"}]}],"form_data":{"adhoc_filters":[{"clause":"WHERE","comparator":"No
+  filter","expressionType":"SIMPLE","operator":"TEMPORAL_RANGE","subject":"jour"}],"datasource":"1__table","header_font_size":0.4,"metric":"trajets","show_trend_line":true,"slice_id":1,"start_y_axis_at_zero":true,"subheader_font_size":0.15,"time_grain_sqla":"P1D","viz_type":"big_number","x_axis":"jour","y_axis_format":",d","force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 1b5411b1-1938-4aac-9afe-66521b74d053
+version: 1.0.0
+dataset_uuid: 8c77ce20-9b09-4649-ae1c-4a5f3944df9d

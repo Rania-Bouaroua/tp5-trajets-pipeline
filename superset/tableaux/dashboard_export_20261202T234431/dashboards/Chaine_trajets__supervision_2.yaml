@@ -1,0 +1,113 @@
+dashboard_title: "Cha\xEEne trajets : supervision"
+description: null
+css: null
+slug: trajets-supervision
+certified_by: null
+certification_details: null
+published: true
+uuid: 516fbc62-7b36-4a26-830d-3a3ff3671821
+position:
+  DASHBOARD_VERSION_KEY: v2
+  ROOT_ID:
+    type: ROOT
+    id: ROOT_ID
+    children:
+    - GRID_ID
+  GRID_ID:
+    type: GRID
+    id: GRID_ID
+    children:
+    - ROW-1
+    - ROW-N-0E7BRTT9
+    parents:
+    - ROOT_ID
+  HEADER_ID:
+    type: HEADER
+    id: HEADER_ID
+    meta:
+      text: "Cha\xEEne trajets : supervision"
+  ROW-1:
+    type: ROW
+    id: ROW-1
+    children:
+    - CHART-duree
+    - CHART-echec
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    meta:
+      background: BACKGROUND_TRANSPARENT
+  CHART-duree:
+    type: CHART
+    id: CHART-duree
+    children: []
+    meta:
+      chartId: 6
+      width: 8
+      height: 70
+      sliceName: "Dur\xE9e des runs (s)"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-1
+  CHART-echec:
+    type: CHART
+    id: CHART-echec
+    children: []
+    meta:
+      chartId: 7
+      width: 4
+      height: 70
+      sliceName: "Runs en \xE9chec"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-1
+  ROW-N-0E7BRTT9:
+    children:
+    - CHART-ND3U02N8
+    - CHART-JYX84MT6
+    id: ROW-N-0E7BRTT9
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    type: ROW
+    parents:
+    - ROOT_ID
+    - GRID_ID
+  CHART-ND3U02N8:
+    children: []
+    id: CHART-ND3U02N8
+    meta:
+      chartId: 6
+      height: 50
+      sliceName: "Dur\xE9e des runs (s)"
+      uuid: 7a35c070-7368-48a9-be00-86da28f36801
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-0E7BRTT9
+  CHART-JYX84MT6:
+    children: []
+    id: CHART-JYX84MT6
+    meta:
+      chartId: 7
+      height: 50
+      sliceName: "Runs en \xE9chec"
+      uuid: 6e4688ef-07c7-4df4-82c6-eb745268a558
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-0E7BRTT9
+metadata:
+  native_filter_configuration: []
+  color_scheme_domain: []
+  shared_label_colors: []
+  map_label_colors: {}
+  label_colors: {}
+theme_uuid: null
+version: 1.0.0

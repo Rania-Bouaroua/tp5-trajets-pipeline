@@ -1,0 +1,31 @@
+slice_name: "Kilom\xE8tres par type de route"
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_line
+params:
+  datasource: 1__table
+  viz_type: echarts_timeseries_line
+  x_axis: jour
+  time_grain_sqla: P1D
+  metrics:
+  - km
+  groupby:
+  - type_route
+  row_limit: 10000
+  show_legend: true
+  y_axis_format: ',.0f'
+  x_axis_time_format: '%d/%m'
+  rich_tooltip: true
+  markerEnabled: true
+  adhoc_filters:
+  - clause: WHERE
+    subject: jour
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+query_context: null
+cache_timeout: null
+uuid: 3d6e2586-6fd2-44dd-a0ea-0a31f859fb38
+version: 1.0.0
+dataset_uuid: 8c77ce20-9b09-4649-ae1c-4a5f3944df9d

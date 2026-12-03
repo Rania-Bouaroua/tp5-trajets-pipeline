@@ -1,0 +1,32 @@
+slice_name: "Trajets par r\xE9gion"
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 1__table
+  viz_type: echarts_timeseries_bar
+  x_axis: region
+  metrics:
+  - trajets
+  groupby: []
+  orientation: horizontal
+  x_axis_sort: trajets
+  x_axis_sort_asc: true
+  row_limit: 100
+  show_value: true
+  y_axis_format: ',d'
+  show_legend: false
+  adhoc_filters:
+  - clause: WHERE
+    subject: jour
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+query_context: '{"datasource":{"id":1,"type":"table"},"force":false,"queries":[{"filters":[{"col":"jour","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":[{"columnType":"BASE_AXIS","sqlExpression":"region","label":"region","expressionType":"SQL","isColumnReference":true}],"metrics":["trajets"],"orderby":[["trajets",false]],"annotation_layers":[],"row_limit":100,"series_columns":[],"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"time_offsets":[],"post_processing":[{"operation":"pivot","options":{"index":["region"],"columns":[],"aggregates":{"trajets":{"operator":"mean"}},"drop_missing_columns":true}},{"operation":"sort","options":{"by":"trajets","ascending":true}},{"operation":"flatten"}]}],"form_data":{"adhoc_filters":[{"clause":"WHERE","comparator":"No
+  filter","expressionType":"SIMPLE","operator":"TEMPORAL_RANGE","subject":"jour"}],"datasource":"1__table","groupby":[],"metrics":["trajets"],"orientation":"horizontal","row_limit":100,"show_legend":false,"show_value":true,"slice_id":4,"viz_type":"echarts_timeseries_bar","x_axis":"region","x_axis_sort":"trajets","x_axis_sort_asc":true,"y_axis_format":",d","force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 1a659bf6-b6d1-4918-897c-9e6c021eae18
+version: 1.0.0
+dataset_uuid: 8c77ce20-9b09-4649-ae1c-4a5f3944df9d
